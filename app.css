@@ -1,0 +1,11 @@
+/* Margem Clara 2.0.0 — ajustes específicos; base compartilhada em /kit.css. */
+[data-kit="margem"] { --k: #15803D; --k2: #D97706; }
+.res-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.res-tile { background: var(--ct-surface-2, #F4F6F8); border: 1px solid var(--ct-border, rgba(15,23,42,.1)); border-radius: 12px; padding: 12px 14px; }
+.res-tile span { display: block; font-size: .8rem; color: var(--ct-muted, #475569); }
+.res-tile strong { display: block; font-size: 1.08rem; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.res-warn { padding: 10px 12px; border-radius: 10px; background: color-mix(in srgb, #DC2626 11%, transparent); color: #B91C1C; font-size: .9rem; }
+[data-ct-theme="dark"] .res-warn { color: #FCA5A5; }
+.ans-big { font-size: clamp(1.85rem, 5vw, 2.35rem); font-weight: 700; letter-spacing: -.02em; line-height: 1.1; font-variant-numeric: tabular-nums; color: var(--k-ink, var(--k)); margin: 0; }
+.ans-sub { margin: 0; font-size: .92rem; color: var(--ct-muted, #475569); }
+@media (max-width: 520px) { .res-grid { grid-template-columns: 1fr 1fr; } }

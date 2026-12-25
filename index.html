@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Calculadora de Margem de Lucro, Markup e Preço de Venda | Margem Clara</title>
-  <meta name="description" content="Calcule preço de venda com taxas, margem de lucro real, markup e ponto de equilíbrio em segundos no navegador. Grátis e sem cadastro.">
+  <title>Margem de Lucro e Preço de Venda | Margem Clara</title>
+  <meta name="description" content="Calcule preço de venda, margem líquida, markup e ponto de equilíbrio com custos e taxas informados. Simulação gerencial no navegador.">
   <meta name="robots" content="index,follow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Calculadora de Margem de Lucro, Markup e Preço de Venda | Margem Clara">
-  <meta property="og:description" content="Calcule preço de venda com taxas, margem de lucro real, markup e ponto de equilíbrio em segundos no navegador. Grátis e sem cadastro.">
+  <meta property="og:title" content="Margem de Lucro e Preço de Venda | Margem Clara">
+  <meta property="og:description" content="Calcule preço de venda, margem líquida, markup e ponto de equilíbrio com custos e taxas informados. Simulação gerencial no navegador.">
   <meta property="og:url" content="https://ferramentasonline.site/margem/">
   <link rel="canonical" href="https://ferramentasonline.site/margem/">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
@@ -20,7 +20,7 @@
   <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
   <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
   <link rel="stylesheet" href="/kit.css?v=2.0.0">
-  <link rel="stylesheet" href="/margem/app.css?v=2.0.0">
+  <link rel="stylesheet" href="/margem/app.css?v=2.0.1">
   <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
   <script src="/kit.js?v=2.0.0" defer></script>
   <script src="/margem/visual.js?v=2.0.0" defer></script>
@@ -45,6 +45,38 @@
   <meta property="og:image:alt" content="Calculadora de Margem de Lucro, Markup e Preço de Venda — ferramenta online gratuita em ferramentasonline.site/margem/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ferramentasonline.site/margem/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Como calcular um preço de venda com margem e taxas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No modo de preço, some o custo do produto e o custo extra por unidade; divida esse total por 1 − (margem desejada + taxas sobre a venda)/100. A margem e as taxas precisam somar menos de 100%. O resultado depende dos custos e percentuais que você informar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é a diferença entre margem de lucro e markup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Markup é o acréscimo calculado sobre o custo; margem é a parcela do preço final que sobra como lucro. Por exemplo, um markup de 50% sobre um custo de R$ 100 resulta em preço de R$ 150 e margem de 33,33%, antes de outros custos e taxas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A ferramenta calcula os tributos da minha empresa ou salva os valores?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não calcula alíquotas fiscais: você informa as taxas usadas na simulação. O código da calculadora processa os campos no navegador e não os persiste nem os envia; valide tributos com profissional contábil. O provedor ainda pode registrar dados técnicos de acesso."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -113,6 +145,14 @@
   <a href="/margem/como-calcular-preco-de-venda-com-taxas/"><strong>Como calcular preço de venda com taxas</strong><span>Como incluir comissão de cartão, marketplace e impostos sem corroer o lucro.</span></a>
   <a href="/margem/como-calcular-ponto-de-equilibrio/"><strong>Como calcular ponto de equilíbrio</strong><span>Quantas vendas por mês pagam seus custos fixos antes de começar o lucro.</span></a>
 </div></section>
+<section class="sec kc-faq no-print" id="faq" aria-labelledby="faq-t">
+  <h2 id="faq-t">Perguntas frequentes sobre margem de lucro e markup</h2>
+  <div class="kc-faq-list">
+    <details><summary>Como calcular um preço de venda com margem e taxas?</summary><p>No modo de preço, some o custo do produto e o custo extra por unidade; divida esse total por 1 − (margem desejada + taxas sobre a venda)/100. A margem e as taxas precisam somar menos de 100%. O resultado depende dos custos e percentuais que você informar.</p></details>
+    <details><summary>Qual é a diferença entre margem de lucro e markup?</summary><p>Markup é o acréscimo calculado sobre o custo; margem é a parcela do preço final que sobra como lucro. Por exemplo, um markup de 50% sobre um custo de R$ 100 resulta em preço de R$ 150 e margem de 33,33%, antes de outros custos e taxas.</p></details>
+    <details><summary>A ferramenta calcula os tributos da minha empresa ou salva os valores?</summary><p>Não calcula alíquotas fiscais: você informa as taxas usadas na simulação. O código da calculadora processa os campos no navegador e não os persiste nem os envia; valide tributos com profissional contábil. O provedor ainda pode registrar dados técnicos de acesso.</p></details>
+  </div>
+</section>
 </main>
 <footer class="bottom no-print"><div class="wrap"><section aria-label="Mais ferramentas do dia a dia"><h2>Mais ferramentas do dia a dia</h2><nav class="more" aria-label="Ferramentas relacionadas"><a href="https://ferramentasonline.site/porcento/">Porcento</a><a href="https://ferramentasonline.site/juros/">Juro Claro</a><a href="https://ferramentasonline.site/recibo/">Recibo Claro</a><a class="all" href="https://ferramentasonline.site/">Ver todas as ferramentas</a></nav></section><div class="fine"><span>Margem Clara — Cálculo informativo no navegador</span><nav aria-label="Links úteis"><a href="/margem/">Calculadora</a><a href="/margem/como-calcular-margem-de-lucro/">Margem de lucro</a><a href="/margem/diferenca-entre-margem-e-markup/">Margem × markup</a><a href="/margem/como-calcular-preco-de-venda-com-taxas/">Preço com taxas</a><a href="/margem/como-calcular-ponto-de-equilibrio/">Ponto de equilíbrio</a></nav></div></div></footer>
 </body>
